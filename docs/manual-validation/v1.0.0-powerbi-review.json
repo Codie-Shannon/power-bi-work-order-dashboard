@@ -1,0 +1,19 @@
+{
+    "schemaVersion":  1,
+    "project":  "Power BI Work Order Dashboard",
+    "version":  "1.0.0",
+    "approved":  true,
+    "reviewedBy":  "Codie Shannon",
+    "reviewedUtc":  "2026-08-08T05:02:07.3968950+00:00",
+    "pbixSha256":  "23359A0570F69E123A328A23395C35356AE1B5ECB5A8D18B53DD46FA0256ADA6",
+    "csvSha256":  "FDCB99E27A52A4EBCE4FDB4F6BFADB87647536F761E30B74D1ED86D10A5AD4ED",
+    "previewSha256":  "40FB00E5907B629F7292EB55A6CAD91077F8B6DAA0613371F66091D2AE0AFF14",
+    "checks":  [
+                   "report opened",
+                   "four KPI cards rendered",
+                   "status and job-type visuals rendered",
+                   "open and overdue table rendered",
+                   "Assigned To slicer changed report state",
+                   "synthetic data boundary confirmed"
+               ]
+}

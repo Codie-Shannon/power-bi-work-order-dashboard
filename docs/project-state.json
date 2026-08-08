@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "Power BI Work Order Dashboard",
+  "version": "1.0.0",
+  "status": "closed",
+  "reportPages": 1,
+  "officialScreenshotGroups": 1,
+  "officialScreenshots": 1,
+  "data": "synthetic",
+  "liveDataConnected": false,
+  "manualPowerBiReviewRequired": true
+}
